@@ -1,0 +1,23 @@
+.staff { width:min(1040px,90%); margin:30px auto 70px; }
+.staff :is(header,article,nav,.staff-filter,form,button) { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+.staff header { border-bottom:1px solid var(--stroke); padding-bottom:25px; }
+.staff .brand { margin-right:auto; }
+.staff h1 { font-size:clamp(32px,4vw,52px); font-weight:670; letter-spacing:-.05em; margin:40px 0 24px; }
+.staff :is(input,select,button) { border:1px solid var(--stroke); padding:10px 14px; border-radius:8px; background:white; }
+.staff button { font-size:14px; font-weight:570; }
+.staff :is(button[aria-pressed=true],button.dark) { background:var(--ink); color:white; }
+.staff form { align-items:flex-end; }
+.staff label { display:grid; gap:8px; }
+.staff form button { min-height:46px; }
+.staff-filter { margin:16px 0; }
+.staff-filter input { flex:1; min-width:min(100%,260px); }
+.staff article { background:white; padding:24px; margin-block:14px; border:1px solid var(--stroke); border-radius:16px; justify-content:space-between; align-items:flex-start; }
+.staff article>div { max-width:100%; overflow-wrap:anywhere; }
+.staff article>div:first-child { flex:1 1 60%; }
+.staff h2 { font-size:23px; margin:8px 0; }
+.staff article a { text-decoration:underline; }
+.staff strong,.staff [role=alert] { color:#a63d0b; display:block; font-weight:600; margin-top:12px; }
+.staff small { color:var(--muted); }
+.staff p { white-space:pre-wrap; color:#494941; margin:14px 0; }
+.staff article button { display:inline-flex; margin-right:5px; }
+.staff button:hover { border-color:var(--orange); }
